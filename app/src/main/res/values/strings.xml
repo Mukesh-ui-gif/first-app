@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Name : </string>
+    <string name="my_mk">Mukesh Kumar</string>
+    <string name="my_classname">B.Tech(CSE)  </string>
+    <string name="my_rollnois">22-B-CSE-054  </string>
+    <string name="my_class">Class :</string>
+    <string name="my_roll">Roll NO.: </string>
+    <string name="my_username">Enter e-mail</string>
+    <string name="my_password">Enter Password</string>
+<string name="log_in"> Login to your account</string>
+    <string name="sign_in">*or Sign in with*</string>
+    <string name="create_acc">Create your Account</string>
+    <string name="confirm_pass">Confirm Password</string>
+    <string name="sign_up">*or Sign up with*</string>
+</resources>
